@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta http-equiv="Cache-Control"
+          content="no-store, no-cache, must-revalidate, max-age=0">
+
+    <meta http-equiv="Pragma" content="no-cache">
+
+    <meta http-equiv="Expires" content="0">
+
+    <title>Painel Flamengo</title>
+
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+    <img src="./maracana.jpg"
+         class="background-image"
+         alt="Background">
+
+
+    <div class="container-otimizado">
+
+        <table>
+
+            <thead>
+
+                <!-- ================================================= -->
+                <!-- RESUMO DOS AGENTES -->
+                <!-- ================================================= -->
+
+                <tr>
+
+                    <th colspan="8"
+                        class="resumo-container">
+
+                        <div class="resumo-status">
+
+
+                            <div class="status-item disponivel">
+
+                                <span class="status-label">
+                                    DISPONÍVEL
+                                </span>
+
+                                <span id="total_disponivel"
+                                      class="status-numero">
+                                    0
+                                </span>
+
+                            </div>
+
+
+                            <div class="status-item atendimento">
+
+                                <span class="status-label">
+                                    EM ATENDIMENTO
+                                </span>
+
+                                <span id="total_atendimento"
+                                      class="status-numero">
+                                    0
+                                </span>
+
+                            </div>
+
+
+                            <!-- <div class="status-item pausa">
+
+                                <span class="status-label">
+                                    OFFLINE
+                                </span>
+
+                                <span id="total_pausa"
+                                      class="status-numero">
+                                    0
+                                </span>
+
+                            </div> -->
+
+
+                        </div>
+
+                    </th>
+
+                </tr>
+
+
+                <!-- ================================================= -->
+                <!-- CABEÇALHO -->
+                <!-- ================================================= -->
+
+                <tr>
+
+                    <th colspan="4"
+                        class="cabecalho-tabela">
+
+                        FILAS GENESYS CLOUD
+
+                    </th>
+
+
+                    <th class="cabecalho-tabela">
+
+                        AGUARDANDO
+
+                    </th>
+
+
+                    <th class="cabecalho-tabela">
+
+                        INTERAGINDO
+
+                    </th>
+
+
+                    <th class="cabecalho-tabela">
+
+                        ALERTANDO
+
+                    </th>
+
+
+                    <th class="cabecalho-tabela">
+
+                        ATENDIMENTOS
+
+                    </th>
+
+                </tr>
+
+
+                <!-- ================================================= -->
+                <!-- TOTAIS -->
+                <!-- ================================================= -->
+
+                <tr>
+
+                    <th colspan="4"
+                        class="cabecalho-tabela">
+
+                        TOTAL
+
+                    </th>
+
+
+                    <th id="total_fila"
+                        class="cabecalho-tabela">
+
+                        0
+
+                    </th>
+
+
+                    <th id="total_interagindo"
+                        class="cabecalho-tabela">
+
+                        0
+
+                    </th>
+
+
+                    <th id="total_alertando"
+                        class="cabecalho-tabela">
+
+                        0
+
+                    </th>
+
+
+                    <th id="total_atendimentos"
+                        class="cabecalho-tabela">
+
+                        0
+
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="genesys_filas"></tbody>
+
+        </table>
+
+
+        <p class="text-center"
+           style="color:#fff; margin:6px 0 0 0; font-size:1rem;">
+
+            Powered by <strong>Central 24 horas</strong>
+
+        </p>
+
+    </div>
+
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>

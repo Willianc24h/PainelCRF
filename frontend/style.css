@@ -1,0 +1,210 @@
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  font-family: Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  position: relative; /* Adicionado para contexto de posicionamento */
+}
+
+.background-image {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+.container-otimizado {
+  width: 100vw;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transform: translateZ(0); /* Melhora renderização em TVs */
+}
+
+.numero-grande {
+  font-size: 4.5rem;
+  font-weight: 700;
+  padding: 10px;
+  min-width: 120px;
+}
+.bg-vermelho {
+  background-color: #f82f2f !important;
+}
+.bg-preto {
+  background-color: #0e1012ad !important;
+}
+.bg-amarelo {
+  background-color: #c0a610 !important;
+}
+
+table {
+  width: 100%;
+  height: calc(90vh - 42px);
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin: 0;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: center;
+  border: 2px solid #444;
+  word-wrap: break-word;
+  vertical-align: middle;
+}
+
+.cabecalho-tabela {
+  font-size: clamp(1rem, 1.5vw, 1.5rem);
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+}
+
+.cabecalho-callback {
+  font-size: 1rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: rgb(0, 0, 0);
+}
+
+.nome-fila {
+  font-size: clamp(1.25rem, 2vw, 2rem);
+  font-weight: 700;
+}
+
+.status-fila {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.cabecalho-tabela {
+  font-weight: 700;
+}
+
+.resumo-status {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  gap: 15px;
+}
+
+.status-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 15px;
+  border-radius: 6px;
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.status-label {
+  font-size: clamp(0.85rem, 1.2vw, 1.2rem);
+  font-weight: 700;
+  color: white;
+  margin-bottom: 2px;
+}
+
+.status-numero {
+  font-size: clamp(2rem, 3vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1;
+  color: white;
+}
+
+.status-item.disponivel {
+  border-bottom: 4px solid #2ecc71;
+}
+
+.status-item.atendimento {
+  border-bottom: 4px solid #3498db;
+}
+
+.status-item.pausa {
+  border-bottom: 4px solid #f1c40f;
+}
+
+.resumo-container {
+  padding: 10px;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.resumo-status {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: stretch;
+  gap: 15px;
+}
+
+.status-item {
+  flex: 1;
+  min-height: 90px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(14, 16, 18, 0.85);
+  border-radius: 6px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.status-label {
+  font-size: clamp(1.5rem, 1.3vw, 1.3rem);
+  font-weight: 700;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.status-numero {
+  font-size: clamp(2rem, 3vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1;
+  color: white;
+}
+
+.status-item.disponivel {
+  border-bottom: 5px solid #2ecc71;
+}
+
+.status-item.atendimento {
+  border-bottom: 5px solid #3498db;
+}
+
+.status-item.pausa {
+  border-bottom: 5px solid #c0a610;
+}
+
+.numero-grande {
+  font-size: 4.5rem;
+  font-weight: 700;
+  padding: 10px;
+  min-width: 120px;
+}
+
+.numero-grande {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.nome-fila {
+  font-size: clamp(1.25rem, 2vw, 2rem);
+  font-weight: 700;
+  text-align: left;
+  padding-left: 25px;
+}
